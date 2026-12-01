@@ -4,12 +4,16 @@ CS student at UC San Diego. I am on the [Triton Droids](https://github.com/trito
 
 **Website:** [begench2002.github.io](https://begench2002.github.io) · **LinkedIn:** [begench-gurbanov](https://www.linkedin.com/in/begench-gurbanov-5126a1229/) · **Email:** [bgurbanov@ucsd.edu](mailto:bgurbanov@ucsd.edu)
 
-<div style="display: flex; flex-wrap: wrap; justify-content: space-around;">
-  <img src="https://github-readme-stats.vercel.app/api?username=Begench2002&show_icons=true&hide_border=true&theme=dark#gh-dark-mode-only" alt="Begench's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Begench2002&layout=compact&hide_border=true&theme=dark#gh-dark-mode-only" alt="Top languages" />
-  <img src="https://github-readme-stats.vercel.app/api?username=Begench2002&show_icons=true&hide_border=true#gh-light-mode-only" alt="Begench's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Begench2002&layout=compact&hide_border=true#gh-light-mode-only" alt="Top languages" />
-</div>
+<p align="left">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg">
+  <img src="./profile-summary-card-output/default/3-stats.svg" alt="Begench's GitHub stats" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg">
+  <img src="./profile-summary-card-output/default/2-most-commit-language.svg" alt="Top languages" />
+</picture>
+</p>
 
 ## Featured work
 
